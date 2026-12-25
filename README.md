@@ -1,6 +1,8 @@
 # ImgCap Chrome Extension
 
 Python CLI 版 [ImgCap-CLI](../imgcap_cli.py) を Chrome 拡張機能に移植したものです。
+Chrome版：[Releases]()
+FireFox版：[Addons Mozilla org](https://addons.mozilla.org/ja/firefox/addon/imgcap/)
 
 ## 機能
 
